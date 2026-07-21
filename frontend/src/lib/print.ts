@@ -23,6 +23,8 @@ th { background: #eee; }
 .card .name { font-weight: 700; font-size: 13px; }
 .card .nisn { color: #555; font-size: 11px; margin-bottom: 4px; }
 .card svg { max-width: 100%; height: auto; }
+.card img { display: block; margin: 4px auto; }
+.card .barcode-val { font-family: ui-monospace, monospace; font-size: 10px; color: #555; margin-top: 3px; letter-spacing: 0.05em; }
 .receipt { width: 280px; margin: 0 auto; font-family: ui-monospace, monospace; font-size: 12px; }
 .receipt hr { border: none; border-top: 1px dashed #000; margin: 6px 0; }
 .rc-row { display: flex; justify-content: space-between; gap: 12px; }
